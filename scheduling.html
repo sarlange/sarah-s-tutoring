@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request a one-on-one tutoring session with Sarah. Share the student's subject, goals, and available dates and times.">
+  <title>Schedule a Tutoring Session | Sarah's Tutoring</title>
+  <link rel="icon" href="assets/sarah-logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html" aria-label="Sarah's Tutoring home"><img src="assets/sarah-logo.png" alt="" width="86" height="80"><span class="brand-text">Sarah's<br>Tutoring</span></a><button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation"><span></span></button><nav class="site-nav" id="main-navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">Meet Sarah</a><a href="tutoring.html">Tutoring</a><a href="resources.html">Free Resources</a><a class="nav-cta" href="scheduling.html" aria-current="page">Schedule</a></nav></div></header>
+
+  <main id="main-content">
+    <section class="page-hero"><div class="container"><div><p class="eyebrow">Request a session</p><h1>Tell me what would help.</h1></div><p>Send a few details and at least one date and time. Your request is not final until Sarah follows up to confirm it.</p></div></section>
+
+    <section class="section">
+      <div class="container form-layout">
+        <form class="schedule-form" id="schedule-form">
+          <div class="form-grid">
+            <div class="field"><label for="name">Parent or student name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="number">Phone number</label><input type="tel" id="number" name="number" autocomplete="tel" inputmode="tel" required></div>
+            <div class="field"><label for="email">Email <span aria-hidden="true">(optional)</span></label><input type="email" id="email" name="email" autocomplete="email"></div>
+            <div class="field"><label for="grade">Student grade</label><select id="grade" name="grade" required><option value="">Choose one</option><option>Elementary school</option><option>Middle school</option><option>9th grade</option><option>10th grade</option><option>11th grade</option><option>12th grade</option><option>College / other</option></select></div>
+            <div class="field field-full"><label for="subject">Subject or course</label><input type="text" id="subject" name="subject" placeholder="Example: Algebra II, AP Physics, essay revision" required></div>
+            <div class="field field-full"><label for="helpDescription">What would you like help with?</label><textarea id="helpDescription" name="helpDescription" placeholder="Share the topic, assignment, upcoming test, or goal." required></textarea></div>
+            <div class="availability-block">
+              <div class="availability-heading">Available dates and times</div>
+              <p>Add a few options if possible. Sarah will confirm which one works.</p>
+              <div id="availability-rows"><div class="availability-row"><input type="date" aria-label="Available date" required><input type="time" aria-label="Available time" required><button class="remove-availability" type="button" aria-label="Clear this availability">Remove</button></div></div>
+              <button class="add-availability" id="add-availability" type="button">+ Add another option</button>
+            </div>
+            <label class="terms"><input type="checkbox" name="terms" required><span>I have reviewed the <a href="payment.html">payment and cancellation policies</a>. I understand that this form is a request and the session is scheduled only after Sarah confirms it.</span></label>
+            <div class="form-actions"><button class="button button-primary" type="submit">Send scheduling request</button><div class="form-status" id="form-status" role="status" aria-live="polite"></div></div>
+          </div>
+        </form>
+
+        <aside class="sidebar-stack">
+          <article class="policy-card"><h2>What happens next?</h2><ul><li>Sarah reviews the subject and availability.</li><li>She follows up personally to confirm a time.</li><li>The student brings the assignment, notes, or topics they want to cover.</li></ul></article>
+          <article class="policy-card"><h2>Session basics</h2><p>Sessions are $45 per hour and can be billed by the quarter-hour. One session may cover multiple subjects when time allows.</p></article>
+          <article class="policy-card"><h2>Need something soon?</h2><p>Last-minute requests are welcome when Sarah has room. There is no fee for asking—just understand that availability may be limited.</p></article>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-top"><div class="footer-brand"><a class="brand" href="index.html"><img src="assets/sarah-logo.png" alt="" width="86" height="80"><span class="brand-text">Sarah's<br>Tutoring</span></a><p>Patient, personal tutoring for elementary through advanced high school students.</p></div><div class="footer-column"><h2>Explore</h2><a href="about.html">Meet Sarah</a><a href="tutoring.html">Tutoring</a><a href="resources.html">Free Resources</a></div><div class="footer-column"><h2>Sessions</h2><a href="scheduling.html">Schedule</a><a href="payment.html">Payment &amp; policies</a></div></div><div class="footer-bottom"><span>© <span data-current-year>2026</span> Sarah's Tutoring</span><span>Made with patience, snacks, and a lot of scratch paper.</span></div></div></footer>
+</body>
+</html>
