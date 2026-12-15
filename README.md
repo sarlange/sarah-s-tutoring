@@ -4,8 +4,6 @@ A responsive, multi-page client website and scheduling portal built for an indep
 
 ## Demo
 
-![Sarah's Tutoring Homepage](./assets/preview.jpg)
-
 - **Live Site:** [sarahs-tutoring-website.vercel.app](https://sarahs-tutoring-website.vercel.app/)
 
 ## Pages & Features
@@ -20,11 +18,3 @@ A responsive, multi-page client website and scheduling portal built for an indep
 
 - **Frontend:** HTML5, CSS3 (`styles.css`), Vanilla JavaScript (`scripts.js`)
 - **Deployment:** Vercel
-
-## How to Run Locally
-
-```bash
-git clone [https://github.com/sarlange/sarah-s-tutoring.git](https://github.com/sarlange/sarah-s-tutoring.git)
-cd sarah-s-tutoring
-# Open index.html directly in your browser, or run a local server:
-npx serve .
