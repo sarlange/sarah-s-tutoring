@@ -1,20 +1,30 @@
-SARAH'S TUTORING — W3SPACES UPLOAD NOTES
+# Sarah's Tutoring Website
 
-1. Upload every file and the assets folder while preserving this structure.
-2. Set index.html as the site's home page.
-3. The scheduling form is already connected to the existing Google Apps Script endpoint.
-4. Before publishing, submit one test scheduling request and confirm that it reaches the connected spreadsheet or notification workflow.
-5. Payment details are intentionally not displayed publicly. Add them only if you want them visible to everyone.
+A responsive, multi-page client website and scheduling portal built for an independent tutoring business serving 50+ students across ~20 subjects from elementary through AP and dual-credit coursework. Designed to streamline parent onboarding, resource sharing, session scheduling, and payments in one lightweight static site.
 
-Files:
-- index.html: Home
-- about.html: Meet Sarah
-- tutoring.html: Subjects and session details
-- resources.html: Free K–12 resource hub
-- scheduling.html: Scheduling request form
-- payment.html: Rates and policies
-- styles.css: Shared design and responsive layout
-- scripts.js: Navigation, FAQ, scheduling form, and current year
-- assets/: Sarah's exact logo
+## Demo
 
-The three approved fonts load through Google Fonts, so there is no fonts folder to upload.
+![Sarah's Tutoring Homepage](./assets/preview.jpg)
+
+- **Live Site:** [sarahs-tutoring-website.vercel.app](https://sarahs-tutoring-website.vercel.app/)
+
+## Pages & Features
+
+- **Home (`index.html`):** Overview of tutoring services, impact metrics (50+ students, ~20 subjects), and quick navigation
+- **Meet Sarah (`about.html`):** Tutor background and teaching approach
+- **Tutoring (`tutoring.html`):** Subject offerings from elementary through AP & Dual Credit
+- **Free Resources (`resources.html`):** Curated study materials for students and parents
+- **Schedule & Payment (`scheduling.html`, `payment.html`):** Session booking and payment workflows
+
+## Tech Stack
+
+- **Frontend:** HTML5, CSS3 (`styles.css`), Vanilla JavaScript (`scripts.js`)
+- **Deployment:** Vercel
+
+## How to Run Locally
+
+```bash
+git clone [https://github.com/sarlange/sarah-s-tutoring.git](https://github.com/sarlange/sarah-s-tutoring.git)
+cd sarah-s-tutoring
+# Open index.html directly in your browser, or run a local server:
+npx serve .
